@@ -24,7 +24,8 @@ Add the following JAVA_OPTS line to the file. Feel free to change the Xmx and Ma
 
 If you are just getting started with Apache Tomcat, you will most likely want to install some admin tools that will help you deploy your Java applications and manage your virtual hosts. Luckily, there are packages that include these tools as web applications.
 
-To install the default Tomcat root page (tomcat-webapps), and the Tomcat Web Application Manager and Virtual Host Manager (tomcat-admin-webapps), run this command:
+To install the default Tomcat root page (tomcat-webapps), and the Tomcat Web Application Manager and Virtual Host Manager (tomcat-admin-webapps), run this command: 
+
     $sudo yum install tomcat-webapps tomcat-admin-webapps 
 
 Answer y at the confirmation prompt.
@@ -33,5 +34,6 @@ This adds the ROOT, examples, sample, manager, and host-manager web apps to the 
 
 ##Install Online Documentation (Optional)
 If you want to install the Tomcat documentation, so that all of the links on the default Tomcat page will work, run this command:
+
     $sudo yum install tomcat-docs-webapp tomcat-javadoc
 
