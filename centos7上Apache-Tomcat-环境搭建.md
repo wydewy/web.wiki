@@ -49,6 +49,7 @@
 
     $java -version
   提示：
+
     java version "1.7.0_67"
     Java(TM) SE Runtime Environment (build 1.7.0_67-b01)
     Java HotSpot(TM) 64-Bit Server VM (build 24.65-b04, mixed mode)
@@ -66,7 +67,8 @@
 　 　export
      CLASSPATH=.:$JAVA_HOME/lib/dt.jar:$JAVA_HOME/lib/tools.jar:$CATALINA_HOME/lib/servlet-api.jar
 
-  ##修改tomcat-users.xml文件，添加管理员账户“tomcat”设置。
+  ##修改tomcat-users.xml文件，添加管理员账户“tomcat”设置。 
+
     vim /usr/local/tomcat/conf/tomcat-users.xml 
     <?xml version='1.0' encoding='utf-8'?> 
     <tomcat-users> 
@@ -74,6 +76,7 @@
        <role rolename="admin-gui"/>  
        <user username="tomcat" password="tomcat" roles="manager-gui,admin-gui"/> 
    </tomcat-users>
+
   ##启动：
 
     $ tomcat-on
@@ -83,10 +86,11 @@
       Using JRE_HOME:        /usr/java/jdk1.7.0_67
       Using CLASSPATH:       /usr/local/tomcat/bin/bootstrap.jar:/usr/local/tomcat/bin/tomcat-juli.jar
       Tomcat started.
-   $netstat -anpt | grep java
-       tcp6       0      0 127.0.0.1:8005          :::*             LISTEN      18313/java 
-       tcp6       0      0 :::8009                 :::*             LISTEN      18313/java
-       tcp6       0      0 :::8080                 :::*             LISTEN      18313/java
+
+       $netstat -anpt | grep java
+         tcp6       0      0 127.0.0.1:8005          :::*             LISTEN      18313/java 
+         tcp6       0      0 :::8009                 :::*             LISTEN      18313/java
+         tcp6       0      0 :::8080                 :::*             LISTEN      18313/java
 
 另外如果不用apache做WEB服务，在防火墙上做如下操作：
 firewall-cmd --permanent --add-port=8080/tcp
