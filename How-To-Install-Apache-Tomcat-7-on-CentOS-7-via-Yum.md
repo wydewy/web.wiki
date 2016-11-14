@@ -85,3 +85,6 @@ Now that Tomcat is up and running, let's access the web management interface in 
 Open in web browser:
 
     http://server_IP_address:8080
+
+Let's take a look at the Manager App, accessible via the link or http://server_IP_address:8080/manager/html
+
