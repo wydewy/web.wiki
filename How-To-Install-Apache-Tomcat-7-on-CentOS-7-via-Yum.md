@@ -4,7 +4,7 @@ Apache Tomcat is a web server and servlet container that is used to serve Java a
 
 #Install Tomcat
 
-.sudo yum install tomcat
+$sudo yum install tomcat
 
 
 Answer y at the confirmation prompt to install tomcat. This will install Tomcat 7 and its dependencies, such as Java, and it will also create the tomcat user.
@@ -13,4 +13,4 @@ Most of the important Tomcat files will be located in /usr/share/tomcat. If you 
 
 Let's make a quick change to the Java options that Tomcat uses when it starts. Open the Tomcat configuration file:
 
-.sudo vi /usr/share/tomcat/conf/tomcat.conf
+$sudo vi /usr/share/tomcat/conf/tomcat.conf
