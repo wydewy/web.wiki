@@ -10,10 +10,10 @@
 下载jdkhttp://www.Oracle.com/technetwork/java/javase/downloads/jdk-6u25-download-346242.html
 #二、安装httpd服务 （編譯安裝）
 
-   tar xzvf httpd-2.2.29.tar.gz   
-   cd httpd-2.2.29   
-   ./configure --prefix=/usr/local/apache2 -enable-so -enable-rewrite  
-   make && make install
+     tar xzvf httpd-2.2.29.tar.gz   
+     cd httpd-2.2.29   
+     ./configure --prefix=/usr/local/apache2 -enable-so -enable-rewrite  
+     make && make install
 
 #三、安装配置jdk开发环境  
 ##1.先看看OpenJDK的安装包
@@ -31,25 +31,27 @@
 
 ##3.卸载Openjdk
 
-##用root用户登录终端
+##（1）用root用户登录终端
 
     $ su root
     $ rpm -e --nodeps java-1.7.0-openjdk-1.7.0.19-2.3.9.1.el6_4.x86_64
     $ rpm -e --nodeps java-1.6.0-openjdk-1.6.0.0-1.61.1.11.11.el6_4.x86_64# rpm -e --nodeps tzdata-java-2013b-1.el6.noarch
     $ rpm -ivh jdk-7u67-linux-x64.rpm
 
-##修改/etc/profile文件，添加JAVA开发环境需要的变量设置。  
+##（2）修改/etc/profile文件，添加JAVA开发环境需要的变量设置。  
 
-      export JAVA_HOME=/usr/java/jdk1.7.0_67
-      export CLASSPATH=.:$JAVA_HOME/jre/lib/rt.jar:$JAVA_HOME/lib/dt.jar:$JAVA_HOME/lib/tools.jar
-      export PATH=$PATH:$JAVA_HOME/bin
+        export JAVA_HOME=/usr/java/jdk1.7.0_67
+        export CLASSPATH=.:$JAVA_HOME/jre/lib/rt.jar:$JAVA_HOME/lib/dt.jar:$JAVA_HOME/lib/tools.jar
+        export PATH=$PATH:$JAVA_HOME/bin
+
+
 
    保存退出
 
     $source /etc/profile
    验证：
 
-    $java -version
+      $java -version
   提示：
 
     java version "1.7.0_67"
