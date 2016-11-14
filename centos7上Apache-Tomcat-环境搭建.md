@@ -71,16 +71,17 @@
 　 　export
      CLASSPATH=.:$JAVA_HOME/lib/dt.jar:$JAVA_HOME/lib/tools.jar:$CATALINA_HOME/lib/servlet-api.jar
 
-  ##修改tomcat-users.xml文件，添加管理员账户“tomcat”设置。 
+##修改tomcat-users.xml文件，添加管理员账户“tomcat”设置。 
 
-    vim /usr/local/tomcat/conf/tomcat-users.xml 
+        vim /usr/local/tomcat/conf/tomcat-users.xml 
 
-      <?xml version='1.0' encoding='utf-8'?> 
-      <tomcat-users> 
-         <role rolename="manager-gui"/>  
-         <role rolename="admin-gui"/>  
-         <user username="tomcat" password="tomcat" roles="manager-gui,admin-gui"/> 
-      </tomcat-users>
+
+          <?xml version='1.0' encoding='utf-8'?> 
+         <tomcat-users> 
+            <role rolename="manager-gui"/>  
+            <role rolename="admin-gui"/>  
+            <user username="tomcat" password="tomcat" roles="manager-gui,admin-gui"/> 
+        </tomcat-users>
 
   ##启动：
 
