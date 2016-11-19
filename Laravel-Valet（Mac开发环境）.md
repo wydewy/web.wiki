@@ -1,0 +1,1 @@
+并不想寫，參考http://laravelacademy.org/post/4147.html
