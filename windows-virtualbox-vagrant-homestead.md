@@ -22,3 +22,11 @@
 克隆完成后，在 Homestead 目录下运行 bash init.sh 命令来创建 Homestead.yaml 配置文件，Homestead.yaml 配置文件文件位于 ~/.homestead 目录：
 
       bash init.sh
+
+##4.启动 Vagrant Box
+
+配置好 Homestead.yaml 文件后，在 Homestead 目录下运行 vagrant up 命令，Vagrant 将会启动虚拟机并自动配置共享文件夹以及 Nginx 站点。
+如果你是在Homestead盒子启动之后进行了上述修改，需要运行 vagrant reload --provision 更新虚拟机上的Nginx配置。
+销毁该机器，可以使用 vagrant destroy –force 命令。
+
+#四、其他參考：http://laravelacademy.org/post/5781.html
