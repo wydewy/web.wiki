@@ -29,4 +29,5 @@
 如果你是在Homestead盒子启动之后进行了上述修改，需要运行 vagrant reload --provision 更新虚拟机上的Nginx配置。
 销毁该机器，可以使用 vagrant destroy –force 命令。
 
-#四、其他參考：http://laravelacademy.org/post/5781.html
+#四、其他參考：
+      http://laravelacademy.org/post/5781.html
